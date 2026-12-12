@@ -6,6 +6,12 @@ SwarmGCS, Türkçe bir yer kontrol istasyonunda otonom sürü davranışını de
 
 ![SwarmGCS masaüstü görünümü, görev haritası ve seçili drone telemetrisi](docs/screenshots/desktop.png)
 
+## Canlı demo
+
+**[SwarmGCS’yi aç](https://swarmgcs.onrender.com)**
+
+FastAPI sağlık kontrolü [`/health`](https://swarmgcs.onrender.com/health) adresinde. Uygulama, telemetri ve görev komutları için güvenli WebSocket bağlantısını (`/ws`) kullanır. Render ücretsiz servisi boşta kaldığında uykuya geçtiği için ilk açılış gecikebilir. Demo oturumu ziyaretçilerle ortak simülasyon durumunu paylaşır.
+
 ## Neden yaptık?
 
 Formasyon, engel kaçınma, rüzgâr ve batarya gibi kuralların birbirini nasıl etkilediğini tek bir deneyde görmek istedik. Örneğin sürü, V formasyonuyla bir engelin çevresinden geçerken dağılıp yeniden toplanabilir. Bu sırada pili kritik seviyeye inen bir drone üsse dönüp şarj olur ve göreve katılır. Harita ve canlı grafik, bu geçişlerin nerede ve ne zaman gerçekleştiğini gösterir.
@@ -112,4 +118,3 @@ Sekiz Pytest testi ve Vite derlemesi geçti. Chrome’da `npm start` üzerinden 
 ## Dar ekran görünümü
 
 <img src="docs/screenshots/mobile.png" alt="SwarmGCS dar ekran yerleşimi, görev haritası ve filo listesi" width="390">
-
