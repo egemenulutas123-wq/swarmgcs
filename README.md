@@ -8,7 +8,9 @@ SwarmGCS, Türkçe bir yer kontrol istasyonunda otonom sürü davranışını de
 
 ## Canlı demo
 
-**[SwarmGCS’yi aç](https://swarmgcs.onrender.com)**
+[![Canlı demo · Render](https://img.shields.io/badge/Canl%C4%B1%20demo-Render-5736b2?style=for-the-badge&logo=render&logoColor=white)](https://swarmgcs.onrender.com)
+
+`main` dalına yapılan her push, Render üzerinden mevcut canlı demo adresine otomatik olarak dağıtılır.
 
 FastAPI sağlık kontrolü [`/health`](https://swarmgcs.onrender.com/health) adresinde. Uygulama, telemetri ve görev komutları için güvenli WebSocket bağlantısını (`/ws`) kullanır. Render ücretsiz servisi boşta kaldığında uykuya geçtiği için ilk açılış gecikebilir. Demo oturumu ziyaretçilerle ortak simülasyon durumunu paylaşır.
 
