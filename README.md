@@ -1,3 +1,5 @@
+**Türkçe** / [English](README.en.md)
+
 # SwarmGCS
 
 **12 drone · 30 Hz fizik · Canlı WebSocket telemetrisi**
