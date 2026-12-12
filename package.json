@@ -1,0 +1,20 @@
+{
+  "name": "swarmgcs",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "start": "npm run build && python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
