@@ -49,7 +49,7 @@ function terrain(){
 }
 let staticMap:HTMLCanvasElement|undefined
 
-export function drawMap(c:CanvasRenderingContext2D,data:Snapshot|null, selected:number, preview:Circle|null,trails:Map<number,Point[]>){
+export function drawMap(c:CanvasRenderingContext2D,data:Snapshot|null, selected:number, preview:Circle|null,trails:Map<number,Point[]>,t:(label:string)=>string){
   staticMap??=terrain()
   c.drawImage(staticMap,0,0)
   const label=(text:string,x:number,y:number,color:string,align:CanvasTextAlign='center')=>{
@@ -64,18 +64,18 @@ export function drawMap(c:CanvasRenderingContext2D,data:Snapshot|null, selected:
   }
   data.obstacles.forEach((item,i)=>{
     circle(item,'#64798688','#192b37a0')
-    label('ENGEL '+(i+1),item.center[0],item.center[1]+4,'#90a6b2')
+    label(t('ENGEL')+' '+(i+1),item.center[0],item.center[1]+4,'#90a6b2')
   })
   data.zones.forEach((item,i)=>{
     circle(item,'#f2a46dde','#b6673527',true)
-    label('YASAK BÖLGE '+(i+1),item.center[0],item.center[1]+3,'#f0ad7a')
+    label(t('YASAK BÖLGE')+' '+(i+1),item.center[0],item.center[1]+3,'#f0ad7a')
   })
   if(preview)circle(preview,'#ffbe83','#ff99592d',true)
   const [bx,by]=data.base
   circle({center:data.base,radius:56},'#7496cf6f','#789af71a',true)
   c.strokeStyle='#9fbbfa';c.lineWidth=2;c.strokeRect(bx-12,by-12,24,24)
   label('H',bx,by+4,'#b7caff')
-  label('ŞARJ ÜSSÜ',bx,by+75,'#a6bbe4')
+  label(t('ŞARJ ÜSSÜ'),bx,by+75,'#a6bbe4')
   c.setLineDash([8,7]);c.beginPath();c.moveTo(bx,by)
   for(const [x,y] of data.waypoints)c.lineTo(x,y)
   c.strokeStyle='#9abccd7c';c.lineWidth=1;c.stroke();c.setLineDash([])
