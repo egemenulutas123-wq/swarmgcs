@@ -12,6 +12,8 @@ SwarmGCS, Türkçe bir yer kontrol istasyonunda otonom sürü davranışını de
 
 `main` dalına yapılan her push, Render üzerinden mevcut canlı demo adresine otomatik olarak dağıtılır.
 
+[Proje portföyünü aç ↗](https://egemen-portfoy.vercel.app)
+
 FastAPI sağlık kontrolü [`/health`](https://swarmgcs.onrender.com/health) adresinde. Uygulama, telemetri ve görev komutları için güvenli WebSocket bağlantısını (`/ws`) kullanır. Render ücretsiz servisi boşta kaldığında uykuya geçtiği için ilk açılış gecikebilir. Demo oturumu ziyaretçilerle ortak simülasyon durumunu paylaşır.
 
 ## Neden yaptık?
